@@ -575,8 +575,8 @@ MIT License - see LICENSE file for details
 
 For questions and support:
 - Twitter: [@deepswap_](https://x.com/deepswap_)
-- Documentation: [docs.deepswap.io](https://docs.deepswap.io)
-- Explorer: [explorer.deepswap.io/deepvm](https://explorer.deepswap.io/deepvm)
+- Documentation: [docs.deepswap.io](https://usedeepswap.xyz/docs)
+- Explorer: [explorer.deepswap.io/deepvm](https://usedeepswap.xyz/deepvm)
 
 ## Audit Status
 
