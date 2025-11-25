@@ -1,0 +1,33 @@
+{
+  "name": "deepvm",
+  "version": "1.0.0",
+  "description": "Privacy layer for Monad with zero-knowledge encryption",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:monad": "hardhat run scripts/deploy.js --network monad",
+    "interact": "hardhat run scripts/interact.js --network monad",
+    "node": "hardhat node",
+    "clean": "hardhat clean"
+  },
+  "keywords": [
+    "blockchain",
+    "privacy",
+    "zero-knowledge",
+    "monad",
+    "ethereum",
+    "solidity",
+    "zk-snark"
+  ],
+  "author": "DeepSwap Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
